@@ -36,7 +36,23 @@ Raw data is not included in this repository. Study data is available at 10.5281/
 
 ## Citation
 
-Manuscript in preparation; contact for details
+## Citation
+
+If you use GLAMP or this code, please cite:
+
+Levine, Z. C., Abay, T., Siddiqui, S. M., et al. Rapid LAMP assay
+development for diverse viral threats using machine learning-guided primer
+design. *medRxiv* (2026). https://doi.org/10.64898/2026.12.07.26369868
+
+BibTeX:
+
+    @article{levine2026glamp,
+      title   = {Rapid LAMP assay development for diverse viral threats using machine learning-guided primer design},
+      author  = {Levine, Zo{\"e} C. and Abay, Tsion and Siddiqui, Sameed M. and others},
+      journal = {medRxiv},
+      year    = {2026},
+      doi     = {10.64898/2026.12.07.26369868}
+    }
 
 ## Contact
 
