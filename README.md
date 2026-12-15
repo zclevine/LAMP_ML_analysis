@@ -1,6 +1,6 @@
 # LAMP_ML_analysis
 
-Code for designing LAMP (loop-mediated isothermal amplification) primer sets, analyzing high-throughput LAMP data, and calculating thermodynamic properties of primer set-target pairs. Includes primer design and scoring, generation of wild-type and mutant target sequences, and analysis of BioMarkX9 (Fluidigm) fluorescence runs. Also includes source code for LAMP-ADAPT, a machine-learning enabled tool for LAMP primer set design which predicts amplification speed and scores primers based on speed and inclusivity. 
+Code for designing LAMP (loop-mediated isothermal amplification) primer sets, analyzing high-throughput LAMP data, and calculating thermodynamic properties of primer set-target pairs. Includes primer design and scoring, generation of wild-type and mutant target sequences, and analysis of BioMarkX9 (Fluidigm) fluorescence runs. Also includes source code for GLAMP, a machine-learning enabled tool for LAMP primer set design which predicts amplification speed and scores primers based on speed and inclusivity. 
 
 ## Repository contents
 
@@ -26,7 +26,9 @@ Code for designing LAMP (loop-mediated isothermal amplification) primer sets, an
 | `BioMarkAnalysisLASV_FINAL.py` | Final `BioMarkAnalysisLASV` class used for the Lassa virus (LASV) experiments. |
 
 ### lamp-design
-Self-contained code for LAMP-ADAPT predictions (see README.md in folder) 
+Self-contained code for guided LAMP (GLAMP) primer design tool (see README.md in folder). Also available as a [free web tool](https://glamp.sabeti.broadinstitute.org/) 
+
+Interested in PCR primer design? Check out [PrimerCast](https://primercast.sabeti.broadinstitute.org/)
 
 See the notebooks for end-to-end examples.
 
@@ -34,7 +36,6 @@ See the notebooks for end-to-end examples.
 
 Raw data is not included in this repository. Study data is available at 10.5281/zenodo.22901592
 
-## Citation
 
 ## Citation
 
@@ -53,6 +54,10 @@ BibTeX:
       year    = {2026},
       doi     = {10.64898/2026.12.07.26369868}
     }
+
+## License and use
+
+This software is free for academic and nonprofit research use under the terms in the [LICENSE](LICENSE.md) file.
 
 ## Contact
 
